@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodesk IT</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar">
+        <div class="nav-inner">
+
+            <!-- logo left side -->
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-name">Prodesk <span class="logo-it">IT</span></span>
+            </div>
+
+            <div class="hamburger" id="ham">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links" id="navlinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="toggleBtn" onclick="toggleTheme()">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero" id="home">
+        <div class="hero-box">
+            <h1>We Build Digital <span>Experiences</span></h1>
+            <p>From SEO to full-stack web development — we help your business grow online and reach more customers.</p>
+            <a href="#services" class="btn">Get Started</a>
+            <a href="#about" class="btn btn2">Learn More</a>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>Prodesk IT is a digital marketing agency that helps businesses grow through smart web solutions and data-driven strategies. We deliver results, every time.</p>
+    </section>
+
+    <!-- services -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <p class="sub">Everything you need to grow online.</p>
+
+        <div class="cards">
+            <div class="card">
+                <div class="icon"><i class="fas fa-search"></i></div>
+                <h3>SEO Optimization</h3>
+                <p>Rank higher on Google with proven SEO strategies. We optimize your site for maximum organic traffic.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Custom websites built for speed and conversion. Landing pages to full apps — we build it right.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fas fa-bullhorn"></i></div>
+                <h3>Digital Marketing</h3>
+                <p>Campaigns across all digital channels. We turn clicks into customers through ads and content.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact" id="contact">
+        <h2>Get In Touch</h2>
+        <p>Ready to grow? Let's build something great together.</p>
+        <a href="mailto:hello@prodesk.in" class="btn">Contact Us</a>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-inner">
+            <p>© 2026 Prodesk IT. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
